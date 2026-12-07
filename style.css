@@ -78,3 +78,28 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
   display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; }
 footer .links { display: flex; flex-wrap: wrap; gap: 18px; }
 footer a { color: var(--muted); }
+
+/* Bereich „Start nicht verpassen“ / Community (07.12.) */
+.hero .btn + .btn { margin-left: 10px; }
+@media (max-width: 480px) { .hero .btn { display: block; margin: 10px auto 0; max-width: 300px; } .hero .btn + .btn { margin-left: auto; } }
+.follow { text-align: center; background: var(--panel); border: 1px solid var(--line); border-radius: 22px;
+  padding: 34px clamp(18px, 4vw, 44px); margin: 30px 0 40px; box-shadow: 0 0 50px rgba(255, 60, 20, 0.12); }
+.follow .live { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em;
+  color: #ff8a7a; background: rgba(255, 50, 40, 0.12); border: 1px solid rgba(255, 70, 60, 0.4); padding: 5px 12px; border-radius: 99px; }
+.follow .live i { width: 8px; height: 8px; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 10px #ff3b30; animation: blink 1.2s infinite; }
+@keyframes blink { 50% { opacity: 0.25; } }
+.follow h2 { font-family: "Kenvector", "Exo 2", sans-serif; color: var(--cream); font-size: clamp(26px, 6vw, 42px); margin: 18px 0 10px; line-height: 1.1; }
+.follow h2 em { font-style: normal; color: #ff4a3a; text-shadow: 0 0 18px rgba(255, 60, 40, 0.7); }
+.follow .en { color: var(--muted); font-size: 14px; margin: -14px auto 24px; max-width: 560px; opacity: 0.85; }
+.social { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 6px 0 28px; }
+.sbtn { min-width: 150px; padding: 13px 22px; border-radius: 14px; font-weight: 800; font-size: 17px; text-decoration: none; color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15); }
+.sbtn:hover { color: #fff; filter: brightness(1.15); }
+.sbtn.tiktok { background: linear-gradient(135deg, #111, #2a2a2a); box-shadow: -3px 0 0 #25f4ee, 3px 0 0 #fe2c55; }
+.sbtn.youtube { background: #e1261c; }
+.sbtn.insta { background: linear-gradient(135deg, #f9ce34, #ee2a7b 50%, #6228d7); }
+.ideas { text-align: left; max-width: 600px; margin: 0 auto; border-top: 1px solid var(--line); padding-top: 22px; }
+.ideas h3 { color: var(--fire2); font-size: 17px; margin: 0 0 10px; text-align: center; }
+.ideas ul { margin: 0; padding-left: 20px; color: var(--text); }
+.ideas li { margin: 6px 0; }
+.ideas .next { text-align: center; margin: 18px 0 0; color: var(--cream); }
