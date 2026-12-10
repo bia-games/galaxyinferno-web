@@ -8,6 +8,20 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<!-- Anonyme Besucher-Statistik (PostHog EU, ohne Cookies, 10.12.2026) -->
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_yQhHkRbZo7fVdo2DxZeqXA53xeno53jDETdiLpVHJmBV", {
+  api_host: "https://eu.i.posthog.com",
+  persistence: "memory",            // keine Cookies, nichts wird auf dem Gerät gespeichert
+  autocapture: false,
+  capture_pageview: true,
+  capture_pageleave: false,
+  disable_session_recording: true,
+  person_profiles: "identified_only"
+});
+posthog.register({ source: "website" });
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -21,7 +35,7 @@
   <h1 class="title">GALAXY<br>INFERNO</h1>
   <p class="sub">Space Shooter für iPhone</p>
   <p class="lead">Ein Finger reicht: Dein Schiff feuert automatisch, du weichst aus, sammelst Münzen und zerlegst ganze Flotten. 60 Level, gewaltige Endbosse und Flüge in 3D – wie weit kommst du?</p>
-  <a class="btn beta-btn" href="#beta">🚀 Jetzt Beta testen · Join the beta</a>
+  <a class="btn beta-btn" href="#beta" onclick="posthog.capture('beta_button',{where:'top'})">🚀 Jetzt Beta testen · Join the beta</a>
   <a class="btn soon" href="#folgen">Start nicht verpassen ↓</a>
 </section>
 <section class="beta" id="beta">
@@ -33,7 +47,7 @@
     <li><b>2</b><span>Tap the button below <b>on your iPhone</b></span></li>
     <li><b>3</b><span>Tap <b>Accept</b> → <b>Install</b> – done!</span></li>
   </ol>
-  <a class="btn big" href="https://testflight.apple.com/join/gUtAjHGh" rel="noopener">🚀 Join the beta</a>
+  <a class="btn big" href="https://testflight.apple.com/join/gUtAjHGh" rel="noopener" onclick="posthog.capture('testflight_click')">🚀 Join the beta</a>
   <p class="note">iPhone · iOS 17 or newer · limited spots · purchases in the beta are free</p>
   <p class="en">Deutsch: TestFlight aus dem App Store laden, dann oben auf „Join the beta“ tippen und „Annehmen“ → „Installieren“. Kostenlos, nur iPhone (ab iOS 17), begrenzte Plätze.</p>
 </section>
@@ -43,9 +57,9 @@
   <p class="lead">Wir bauen Galaxy Inferno öffentlich – mit neuen Videos fast jeden Tag. Eure Ideen aus den Kommentaren setzen wir in Videos um, und die besten kommen ins Spiel. Folge uns, damit du den Start im App Store nicht verpasst.</p>
   <p class="en">We're building Galaxy Inferno in public. We turn your comment ideas into videos – and the best ones make it into the game. Follow so you don't miss the App Store launch.</p>
   <div class="social">
-    <a class="sbtn tiktok" href="https://www.tiktok.com/@galaxyinfernogame" target="_blank" rel="noopener">TikTok</a>
-    <a class="sbtn youtube" href="https://www.youtube.com/@galaxyinfernogame" target="_blank" rel="noopener">YouTube</a>
-    <a class="sbtn insta" href="https://www.instagram.com/galaxyinfernogame/" target="_blank" rel="noopener">Instagram</a>
+    <a class="sbtn tiktok" onclick="posthog.capture('social_click',{to:'tiktok'})" href="https://www.tiktok.com/@galaxyinfernogame" target="_blank" rel="noopener">TikTok</a>
+    <a class="sbtn youtube" onclick="posthog.capture('social_click',{to:'youtube'})" href="https://www.youtube.com/@galaxyinfernogame" target="_blank" rel="noopener">YouTube</a>
+    <a class="sbtn insta" onclick="posthog.capture('social_click',{to:'instagram'})" href="https://www.instagram.com/galaxyinfernogame/" target="_blank" rel="noopener">Instagram</a>
   </div>
   <div class="ideas">
     <h3>Ideen aus der Community – in unseren Videos gezeigt</h3>
