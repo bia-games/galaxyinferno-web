@@ -122,3 +122,9 @@ footer a { color: var(--muted); }
 .beta .btn.big { font-size: 20px; padding: 16px 34px; }
 .beta .note { color: var(--muted); font-size: 13px; margin: 14px 0 6px; }
 .beta .en { color: var(--muted); font-size: 13px; max-width: 520px; margin: 6px auto 0; opacity: 0.85; }
+
+/* 14.12.: Geräte-Hinweis in der Beta-Box (Android kommt bald / am Computer aufs iPhone wechseln) */
+.beta .pnote { max-width: 460px; margin: 0 auto 18px; padding: 14px 16px; border-radius: 14px; text-align: left; line-height: 1.45;
+  background: rgba(80, 160, 255, 0.10); border: 1px solid rgba(110, 180, 255, 0.45); color: var(--cream); font-size: 15px; }
+.beta .pnote small { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
+.beta .pnote .btn.yt { display: inline-block; margin-top: 10px; padding: 10px 18px; font-size: 15px; background: #ff2d2d; color: #fff; }

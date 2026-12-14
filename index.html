@@ -47,6 +47,16 @@ posthog.register({ source: "website" });
     <li><b>2</b><span>Tap the button below <b>on your iPhone</b></span></li>
     <li><b>3</b><span>Tap <b>Accept</b> → <b>Install</b> – done!</span></li>
   </ol>
+  <div class="pnote" id="note-android" hidden>
+    <b>🤖 On Android?</b> The beta is iPhone-only for now – the <b>Android version is coming soon</b>.
+    Follow us on YouTube so you don't miss it!
+    <a class="btn yt" href="https://www.youtube.com/@galaxyinfernogame" target="_blank" rel="noopener" onclick="posthog.capture('social_click',{to:'youtube',where:'android_note'})">▶ Follow on YouTube</a>
+    <small>Android? Die Beta gibt es erst fürs iPhone – die Android-Version kommt bald. Folge uns auf YouTube!</small>
+  </div>
+  <div class="pnote" id="note-desktop" hidden>
+    <b>💻 On a computer?</b> TestFlight only works on the iPhone – <b>open galaxyinferno.de on your iPhone</b> and tap the button there.
+    <small>Am Computer? Öffne galaxyinferno.de auf deinem iPhone und tippe dort auf den Knopf.</small>
+  </div>
   <a class="btn big" href="https://testflight.apple.com/join/gUtAjHGh" rel="noopener" onclick="posthog.capture('testflight_click')">🚀 Join the beta</a>
   <p class="note">iPhone · iOS 17 or newer · limited spots · purchases in the beta are free</p>
   <p class="en">Deutsch: TestFlight aus dem App Store laden, dann oben auf „Join the beta“ tippen und „Annehmen“ → „Installieren“. Kostenlos, nur iPhone (ab iOS 17), begrenzte Plätze.</p>
@@ -91,5 +101,18 @@ posthog.register({ source: "website" });
   <span class="links"><a href="support.html">Support</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></span>
 </footer>
 </div>
+<script>
+// Hinweis je nach Gerät: Android → Android kommt bald; Computer → auf dem iPhone öffnen (iPhone/iPad: nichts)
+(function () {
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var el = android ? document.getElementById("note-android") : (!ios && !/Mobi/i.test(ua) ? document.getElementById("note-desktop") : null);
+  if (el) {
+    el.hidden = false;
+    try { posthog.capture(android ? "android_visit" : "desktop_visit"); } catch (e) {}
+  }
+})();
+</script>
 </body>
 </html>
