@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "_info": "Galaxy Inferno Balance. 1.0 = unveraendert. Gilt ab der naechsten Runde. Werte werden im Spiel auf sichere Bereiche begrenzt.",
+  "_info": "Galaxy Inferno Balance. 1.0 = unveraendert. Gilt ab der naechsten Runde. Werte werden im Spiel auf sichere Bereiche begrenzt. test_ads: 1 = Testvideos (bis App-Store-Start), am Starttag auf 0!",
   "enemy_hp": 1.0,
   "enemy_fire": 1.0,
   "enemy_speed": 1.0,
@@ -17,5 +17,6 @@
   ],
   "life_regen_min": 20,
   "wheel_cooldown_h": 2.5,
-  "vault_part": 0.12
+  "vault_part": 0.12,
+  "test_ads": 1
 }
