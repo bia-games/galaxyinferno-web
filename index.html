@@ -35,37 +35,32 @@ posthog.register({ source: "website" });
   <h1 class="title">GALAXY<br>INFERNO</h1>
   <p class="sub">Space Shooter für iPhone</p>
   <p class="lead">Ein Finger reicht: Dein Schiff feuert automatisch, du weichst aus, sammelst Münzen und zerlegst ganze Flotten. 60 Level, gewaltige Endbosse und Flüge in 3D – wie weit kommst du?</p>
-  <a class="btn beta-btn" href="#beta" onclick="posthog.capture('beta_button',{where:'top'})">🚀 Jetzt Beta testen · Join the beta</a>
-  <a class="btn soon" href="#folgen">Start nicht verpassen ↓</a>
+  <a class="btn beta-btn" href="https://apps.apple.com/app/id6845066926" rel="noopener" onclick="posthog.capture('appstore_click',{where:'top'})">📲 Jetzt laden · Download on the App Store</a>
+  <a class="btn soon" href="#folgen">Android kommt bald ↓</a>
 </section>
 <section class="beta" id="beta">
-  <span class="live"><i></i>BETA LIVE</span>
-  <h2>Play it <em>before</em> launch.</h2>
-  <p class="lead">Galaxy Inferno is in beta on iPhone. It's free – just 3 steps:</p>
-  <ol class="steps">
-    <li><b>1</b><span>Download <b>TestFlight</b> from the App Store <small>(Apple's official beta app)</small></span></li>
-    <li><b>2</b><span>Tap the button below <b>on your iPhone</b></span></li>
-    <li><b>3</b><span>Tap <b>Accept</b> → <b>Install</b> – done!</span></li>
-  </ol>
+  <span class="live"><i></i>OUT NOW · JETZT ERHÄLTLICH</span>
+  <h2>Now on the <em>App Store</em>.</h2>
+  <p class="lead">Galaxy Inferno is live on iPhone – free to play. How far can you get?</p>
   <div class="pnote" id="note-android" hidden>
-    <b>🤖 On Android?</b> The beta is iPhone-only for now – the <b>Android version is coming soon</b>.
+    <b>🤖 On Android?</b> The <b>Android version is coming soon</b> (early access on Google Play is in review).
     Follow us on YouTube so you don't miss it!
     <a class="btn yt" href="https://www.youtube.com/@galaxyinfernogame" target="_blank" rel="noopener" onclick="posthog.capture('social_click',{to:'youtube',where:'android_note'})">▶ Follow on YouTube</a>
-    <small>Android? Die Beta gibt es erst fürs iPhone – die Android-Version kommt bald. Folge uns auf YouTube!</small>
+    <small>Android? Die Android-Version kommt bald – folge uns auf YouTube, dann verpasst du sie nicht!</small>
   </div>
   <div class="pnote" id="note-desktop" hidden>
-    <b>💻 On a computer?</b> TestFlight only works on the iPhone – <b>open galaxyinferno.de on your iPhone</b> and tap the button there.
-    <small>Am Computer? Öffne galaxyinferno.de auf deinem iPhone und tippe dort auf den Knopf.</small>
+    <b>💻 On a computer?</b> Galaxy Inferno is an iPhone game – <b>search “Galaxy Inferno” in the App Store</b> on your iPhone.
+    <small>Am Computer? Such im App Store auf deinem iPhone nach „Galaxy Inferno“.</small>
   </div>
-  <a class="btn big" href="https://testflight.apple.com/join/gUtAjHGh" rel="noopener" onclick="posthog.capture('testflight_click')">🚀 Join the beta</a>
-  <p class="note">iPhone · iOS 17 or newer · limited spots · purchases in the beta are free</p>
-  <p class="en">Deutsch: TestFlight aus dem App Store laden, dann oben auf „Join the beta“ tippen und „Annehmen“ → „Installieren“. Kostenlos, nur iPhone (ab iOS 17), begrenzte Plätze.</p>
+  <a class="btn big" href="https://apps.apple.com/app/id6845066926" rel="noopener" onclick="posthog.capture('appstore_click',{where:'main'})">📲 Download on the App Store</a>
+  <p class="note">iPhone · iOS 17 or newer · free with optional in-app purchases</p>
+  <p class="en">Deutsch: Jetzt kostenlos im App Store – einfach auf den Knopf tippen und laden.</p>
 </section>
 <section class="follow" id="folgen">
   <span class="live"><i></i>LIVE IN ENTWICKLUNG · IN DEVELOPMENT</span>
   <h2>Der Boss lernt von <em>dir</em>.</h2>
-  <p class="lead">Wir bauen Galaxy Inferno öffentlich – mit neuen Videos fast jeden Tag. Eure Ideen aus den Kommentaren setzen wir in Videos um, und die besten kommen ins Spiel. Folge uns, damit du den Start im App Store nicht verpasst.</p>
-  <p class="en">We're building Galaxy Inferno in public. We turn your comment ideas into videos – and the best ones make it into the game. Follow so you don't miss the App Store launch.</p>
+  <p class="lead">Wir bauen Galaxy Inferno öffentlich – mit neuen Videos fast jeden Tag. Eure Ideen aus den Kommentaren setzen wir in Videos um, und die besten kommen ins Spiel. Folge uns, damit du den Android-Start nicht verpasst.</p>
+  <p class="en">We're building Galaxy Inferno in public. We turn your comment ideas into videos – and the best ones make it into the game. Follow so you don't miss the Android launch.</p>
   <div class="social">
     <a class="sbtn tiktok" onclick="posthog.capture('social_click',{to:'tiktok'})" href="https://www.tiktok.com/@galaxyinfernogame" target="_blank" rel="noopener">TikTok</a>
     <a class="sbtn youtube" onclick="posthog.capture('social_click',{to:'youtube'})" href="https://www.youtube.com/@galaxyinfernogame" target="_blank" rel="noopener">YouTube</a>
