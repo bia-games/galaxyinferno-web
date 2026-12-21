@@ -33,34 +33,34 @@ posthog.register({ source: "website" });
 <section class="hero">
   <img class="appicon" src="img/icon.png" alt="App-Icon Galaxy Inferno">
   <h1 class="title">GALAXY<br>INFERNO</h1>
-  <p class="sub">Space Shooter für iPhone</p>
+  <p class="sub">Space Shooter für iPhone &amp; Android</p>
   <p class="lead">Ein Finger reicht: Dein Schiff feuert automatisch, du weichst aus, sammelst Münzen und zerlegst ganze Flotten. 60 Level, gewaltige Endbosse und Flüge in 3D – wie weit kommst du?</p>
   <a class="btn beta-btn" href="https://apps.apple.com/app/id6845066926" rel="noopener" onclick="posthog.capture('appstore_click',{where:'top'})">📲 Jetzt laden · Download on the App Store</a>
-  <a class="btn soon" href="#folgen">Android kommt bald ↓</a>
+  <a class="btn play-btn" href="https://play.google.com/store/apps/details?id=de.biaservice.galaxyinferno" rel="noopener" onclick="posthog.capture('playstore_click',{where:'top'})">🤖 Android · Get it on Google Play</a>
 </section>
 <section class="beta" id="beta">
   <span class="live"><i></i>OUT NOW · JETZT ERHÄLTLICH</span>
-  <h2>Now on the <em>App Store</em>.</h2>
-  <p class="lead">Galaxy Inferno is live on iPhone – free to play. How far can you get?</p>
+  <h2>Now on <em>iPhone &amp; Android</em>.</h2>
+  <p class="lead">Galaxy Inferno is live on iPhone – and in early access on Google Play. Free to play. How far can you get?</p>
   <div class="pnote" id="note-android" hidden>
-    <b>🤖 On Android?</b> The <b>Android version is coming soon</b> (early access on Google Play is in review).
-    Follow us on YouTube so you don't miss it!
-    <a class="btn yt" href="https://www.youtube.com/@galaxyinfernogame" target="_blank" rel="noopener" onclick="posthog.capture('social_click',{to:'youtube',where:'android_note'})">▶ Follow on YouTube</a>
-    <small>Android? Die Android-Version kommt bald – folge uns auf YouTube, dann verpasst du sie nicht!</small>
+    <b>🤖 On Android?</b> Galaxy Inferno is now in <b>early access on Google Play</b> – free to play!
+    <a class="btn yt play-note" href="https://play.google.com/store/apps/details?id=de.biaservice.galaxyinferno" rel="noopener" onclick="posthog.capture('playstore_click',{where:'android_note'})">▶ Get it on Google Play</a>
+    <small>Android? Galaxy Inferno ist jetzt im Early Access bei Google Play – kostenlos!</small>
   </div>
   <div class="pnote" id="note-desktop" hidden>
-    <b>💻 On a computer?</b> Galaxy Inferno is an iPhone game – <b>search “Galaxy Inferno” in the App Store</b> on your iPhone.
-    <small>Am Computer? Such im App Store auf deinem iPhone nach „Galaxy Inferno“.</small>
+    <b>💻 On a computer?</b> Galaxy Inferno is a mobile game – <b>search “Galaxy Inferno”</b> in the App Store (iPhone) or on Google Play (Android).
+    <small>Am Computer? Such auf deinem Handy im App Store oder bei Google Play nach „Galaxy Inferno“.</small>
   </div>
   <a class="btn big" href="https://apps.apple.com/app/id6845066926" rel="noopener" onclick="posthog.capture('appstore_click',{where:'main'})">📲 Download on the App Store</a>
-  <p class="note">iPhone · iOS 17 or newer · free with optional in-app purchases</p>
-  <p class="en">Deutsch: Jetzt kostenlos im App Store – einfach auf den Knopf tippen und laden.</p>
+  <a class="btn big play-btn" href="https://play.google.com/store/apps/details?id=de.biaservice.galaxyinferno" rel="noopener" onclick="posthog.capture('playstore_click',{where:'main'})">🤖 Get it on Google Play</a>
+  <p class="note">iPhone (iOS 17+) · Android (early access) · free with optional in-app purchases</p>
+  <p class="en">Deutsch: Jetzt kostenlos im App Store und bei Google Play (Early Access) – einfach auf den Knopf tippen und laden.</p>
 </section>
 <section class="follow" id="folgen">
   <span class="live"><i></i>LIVE IN ENTWICKLUNG · IN DEVELOPMENT</span>
   <h2>Der Boss lernt von <em>dir</em>.</h2>
-  <p class="lead">Wir bauen Galaxy Inferno öffentlich – mit neuen Videos fast jeden Tag. Eure Ideen aus den Kommentaren setzen wir in Videos um, und die besten kommen ins Spiel. Folge uns, damit du den Android-Start nicht verpasst.</p>
-  <p class="en">We're building Galaxy Inferno in public. We turn your comment ideas into videos – and the best ones make it into the game. Follow so you don't miss the Android launch.</p>
+  <p class="lead">Wir bauen Galaxy Inferno öffentlich – mit neuen Videos fast jeden Tag. Eure Ideen aus den Kommentaren setzen wir in Videos um, und die besten kommen ins Spiel. Folge uns, damit du keine neuen Level und Updates verpasst.</p>
+  <p class="en">We're building Galaxy Inferno in public. We turn your comment ideas into videos – and the best ones make it into the game. Follow so you don't miss new levels and updates.</p>
   <div class="social">
     <a class="sbtn tiktok" onclick="posthog.capture('social_click',{to:'tiktok'})" href="https://www.tiktok.com/@galaxyinfernogame" target="_blank" rel="noopener">TikTok</a>
     <a class="sbtn youtube" onclick="posthog.capture('social_click',{to:'youtube'})" href="https://www.youtube.com/@galaxyinfernogame" target="_blank" rel="noopener">YouTube</a>
@@ -97,7 +97,7 @@ posthog.register({ source: "website" });
 </footer>
 </div>
 <script>
-// Hinweis je nach Gerät: Android → Android kommt bald; Computer → auf dem iPhone öffnen (iPhone/iPad: nichts)
+// Hinweis je nach Gerät: Android → Google-Play-Link; Computer → auf dem iPhone öffnen (iPhone/iPad: nichts)
 (function () {
   var ua = navigator.userAgent || "";
   var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);

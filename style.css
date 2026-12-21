@@ -128,3 +128,9 @@ footer a { color: var(--muted); }
   background: rgba(80, 160, 255, 0.10); border: 1px solid rgba(110, 180, 255, 0.45); color: var(--cream); font-size: 15px; }
 .beta .pnote small { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
 .beta .pnote .btn.yt { display: inline-block; margin-top: 10px; padding: 10px 18px; font-size: 15px; background: #ff2d2d; color: #fff; }
+
+/* 21.12.: Android live (Google Play Early Access) */
+.btn.play-btn { background: linear-gradient(180deg, #34c47a, #1f9a5a); color: #fff; }
+
+.beta .btn.big.play-btn { margin-top: 12px; }
+.beta .pnote .btn.play-note { background: #1f9a5a; }
